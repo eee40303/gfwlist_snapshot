@@ -1469,6 +1469,7 @@ iipdigital.usembassy.gov
 !--boxun.azurewebsites.net doesn't exist.
 ||boxun*.azurewebsites.net
 !--------------------BB-------------------------
+||buygpt.pro
 ||boylove.cc
 ||blue-plus.net
 ||briarproject.org
@@ -1640,6 +1641,7 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||cohere.com
 ||cnyes.com
 ||cmoney.tw
 ||cmmedia.com.tw
